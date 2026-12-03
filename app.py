@@ -102,10 +102,10 @@ if menu == "🏠 Início / Sobre":
     st.subheader("Bem-vindo à Science Nexus Plataforma Científica")
     st.write("Central oficial de gestão acadêmica, submissão de resumos, acompanhamento de avaliação e publicação de anais.")
     st.markdown("""
-    * **Inscrições:** Gratuitas para PUC Goiás / Pagas (Standby) para externos mediante envio de comprovante.
-    * **Submissões:** Realizadas via formulário específico com normas detalhadas por modalidade.
-    * **Registros:** Anais com **ISBN** e **DOI** opcional.
-    * **Avaliação:** Acompanhe em tempo real se seu trabalho está em análise, aprovado ou pendente de correções.
+- **Inscrições:** Gratuitas para PUC Goiás / Pagas (Standby) para externos mediante envio de comprovante.
+- **Submissões:** Realizadas via formulário específico com normas detalhadas por modalidade.
+- **Registros:** Anais com **ISBN** e **DOI** opcional.
+- **Avaliação:** Acompanhe em tempo real se seu trabalho está em análise, aprovado ou pendente de correções.
     """)
 
 # --- 2. EVENTOS ECISS ---
@@ -123,7 +123,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("enfermagemmostra.jpeg", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 1 (ENF) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se como **OUVINTE** no Evento (ENF)", "https://forms.gle/AEKzjXv7V3sX3TnZ8")
         st.link_button("🔗 Inscrever trabalhos no evento (ENF)", "https://forms.gle/xbwomTtQY9SfcHDB9")
 
@@ -132,7 +132,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_enf_evento2.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 2 (ENF) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 2º Evento (ENF)", "https://forms.gle/LINK_INSCRICAO_ENF_EV2")
         
         st.markdown("---")
@@ -140,22 +140,22 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_enf_evento3.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 3 (ENF) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 3º Evento (ENF)", "https://forms.gle/LINK_INSCRICAO_ENF_EV3")
         
     with tab_fisio:
         try:
             st.image("logo_jornada.png.jpg", width=400)
         except Exception:
-            st.caption("ℹ️ *[Logo institucional da Jornada não encontrada no repositório]*")
+            pass
             
         st.markdown("### 🩺 Jornada Científica do Curso de Fisioterapia")
         st.write("""
-        * **Público-alvo:** Estudantes, docentes, profissionais e pesquisadores.
-        * **Investimento:** 
-          * Estudantes, Docentes e Banca da PUC Goiás: **Gratuito**.
-          * Participantes Externos: **R$ 10,00** (Standby mediante comprovante na chave `eventos@sciencenexus.com.br`).
-        * **Destaque:** Permite submissão de Resumos Simples e Expandidos.
+- **Público-alvo:** Estudantes, docentes, profissionais e pesquisadores.
+- **Investimento:** 
+  - Estudantes, Docentes e Banca da PUC Goiás: **Gratuito**.
+  - Participantes Externos: **R$ 10,00** (Standby mediante comprovante na chave `eventos@sciencenexus.com.br`).
+- **Destaque:** Permite submissão de Resumos Simples e Expandidos.
         """)
         st.markdown("### **EIXOS TEMÁTICOS**")
         st.write("**Fisioterapia Musculo Esquelética, Neurológica, Cardiorrespiratória, Terapia Intensiva, Geriatria e Gerontologia, Saúde da Mulher, Saúde Coletiva, Tecnologias e Inteligência Artificial na Saúde e Outras Áreas.**")
@@ -177,7 +177,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_fisio_evento2.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 2 (FISIO) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 2º Evento (FISIO)", "https://forms.gle/LINK_INSCRICAO_FISIO_EV2")
         
         st.markdown("---")
@@ -185,15 +185,15 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_fisio_evento3.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 3 (FISIO) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 3º Evento (FISIO)", "https://forms.gle/LINK_INSCRICAO_FISIO_EV3")
         
     with tab_fono:
         st.markdown("### 🗣️ O Uso Ético da Inteligência Artificial na Fonoaudiologia")
         st.write("""
-        * **Data:** 07 de dezembro de 2026  
-        * **Horário:** 19:30h  
-        * **Local:** Auditório da Área 4 da PUC Goiás  
+- **Data:** 07 de dezembro de 2026  
+- **Horário:** 19:30h  
+- **Local:** Auditório da Área 4 da PUC Goiás  
         """)
         
         try:
@@ -202,7 +202,7 @@ elif menu == "🏛️ Eventos ECISS":
             try:
                 st.image("logo_fono_evento1", width=400)
             except Exception:
-                st.caption("ℹ️ *[Logo 'fono' do evento não encontrada no repositório]*")
+                pass
                 
         st.markdown("---")
         st.markdown("#### 📱 Inscrição via QR Code / Link Dedicado")
@@ -213,7 +213,7 @@ elif menu == "🏛️ Eventos ECISS":
             try:
                 st.image("logo_fono_evento1", width=300)
             except Exception:
-                st.caption("ℹ️ *[Imagem 'jornadafono' com QR Code não encontrada no repositório]*")
+                pass
                 
         st.link_button("🔗 Inscrever-se como **OUVINTE** no Evento", "https://forms.gle/oC6S7KM46M4qrhkZA")
         
@@ -224,7 +224,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_fono_evento2.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 2 (FONO) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 2º Evento (FONO)", "https://forms.gle/LINK_INSCRICAO_FONO_EV2")
         
         st.markdown("---")
@@ -232,7 +232,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_fono_evento3.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 3 (FONO) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 3º Evento (FONO)", "https://forms.gle/LINK_INSCRICAO_FONO_EV3")
         
     with tab_gastro:
@@ -242,7 +242,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_gastro_evento1.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 1 (GASTRO) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 1º Evento (GASTRO)", "https://forms.gle/LINK_INSCRICAO_GASTRO_EV1")
         
         st.markdown("---")
@@ -250,7 +250,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_gastro_evento2.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 2 (GASTRO) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 2º Evento (GASTRO)", "https://forms.gle/LINK_INSCRICAO_GASTRO_EV2")
         
         st.markdown("---")
@@ -258,7 +258,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_gastro_evento3.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 3 (GASTRO) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 3º Evento (GASTRO)", "https://forms.gle/LINK_INSCRICAO_GASTRO_EV3")
         
     with tab_nutri:
@@ -268,7 +268,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_nutri_evento1.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 1 (NUTRI) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 1º Evento (NUTRI)", "https://forms.gle/LINK_INSCRICAO_NUTRI_EV1")
         
         st.markdown("---")
@@ -276,7 +276,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_nutri_evento2.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 2 (NUTRI) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 2º Evento (NUTRI)", "https://forms.gle/LINK_INSCRICAO_NUTRI_EV2")
         
         st.markdown("---")
@@ -284,7 +284,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_nutri_evento3.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 3 (NUTRI) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 3º Evento (NUTRI)", "https://forms.gle/LINK_INSCRICAO_NUTRI_EV3")
         
     with tab_psi:
@@ -294,7 +294,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_psi_evento1.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 1 (PSI) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 1º Evento (PSI)", "https://forms.gle/LINK_INSCRICAO_PSI_EV1")
         
         st.markdown("---")
@@ -302,7 +302,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_psi_evento2.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 2 (PSI) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 2º Evento (PSI)", "https://forms.gle/LINK_INSCRICAO_PSI_EV2")
         
         st.markdown("---")
@@ -310,7 +310,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_psi_evento3.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 3 (PSI) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 3º Evento (PSI)", "https://forms.gle/LINK_INSCRICAO_PSI_EV3")
         
     with tab_ser:
@@ -320,7 +320,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_ser_evento1.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 1 (SER) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 1º Evento (SER)", "https://forms.gle/LINK_INSCRICAO_SER_EV1")
         
         st.markdown("---")
@@ -328,7 +328,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_ser_evento2.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 2 (SER) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 2º Evento (SER)", "https://forms.gle/LINK_INSCRICAO_SER_EV2")
         
         st.markdown("---")
@@ -336,7 +336,7 @@ elif menu == "🏛️ Eventos ECISS":
         try:
             st.image("logo_ser_evento3.png", width=350)
         except Exception:
-            st.caption("ℹ️ *[Logo do Evento 3 (SER) não encontrada]*")
+            pass
         st.link_button("🔗 Inscrever-se no 3º Evento (SER)", "https://forms.gle/LINK_INSCRICAO_SER_EV3")
 
 # --- 3. EVENTOS E INSCRIÇÕES ---
@@ -359,7 +359,7 @@ elif menu == "🎟️ Eventos e Inscrições":
         try:
             st.image("monitores.jpg", width=400)
         except Exception:
-            st.caption("ℹ️ *[Logo/Imagem do evento não encontrada]*")
+            pass
             
         st.markdown("### 🤲 Acolhimento dos Monitores Caeme/Prograd (ENCERRADO)")
         st.write("Data: Público: Edição: 20XX/X.")
@@ -373,7 +373,7 @@ elif menu == "🎟️ Eventos e Inscrições":
         try:
             st.image("minicurso.jpg", width=400)
         except Exception:
-            st.caption("ℹ️ *[Logo do Minicurso não encontrada]*")
+            pass
             
         st.markdown("### 🤲 Minicurso Prático: Reabilitação e Terapia Manual")
         st.write("Detalhes e práticas avançadas em terapia manual para acadêmicos e profissionais.")
@@ -387,7 +387,7 @@ elif menu == "🎟️ Eventos e Inscrições":
         try:
             st.image("workshop.jpg", width=400)
         except Exception:
-            st.caption("ℹ️ *[Logo do Workshop não encontrada]*")
+            pass
             
         st.markdown("### 💡 Workshop: Inovação e Tecnologias em Saúde")
         st.write("Discussão sobre novas tecnologias e o futuro da reabilitação e saúde.")
@@ -401,7 +401,7 @@ elif menu == "🎟️ Eventos e Inscrições":
         try:
             st.image("simposio.jpg", width=400)
         except Exception:
-            st.caption("ℹ️ *[Logo do Simpósio não encontrada]*")
+            pass
             
         st.markdown("### 📊 Simpósio de Saúde Coletiva e Políticas Públicas")
         st.write("Debates e mesas-redondas sobre o impacto das políticas públicas na saúde.")
@@ -416,12 +416,12 @@ elif menu == "🎟️ Eventos e Inscrições":
         try:
             st.image("encontro.jpg", width=400)
         except Exception:
-            st.caption("ℹ️ *[Logo do Encontro não encontrada]*")
+            pass
             
         st.markdown("### 🎓 Encontro Científico Psico História e as Leis da Robótica")
         st.write("""
-        * **Foco:** Integração científica dos acadêmicos da graduação.
-        * **Investimento:** Gratuito para a comunidade acadêmica da FST.
+- **Foco:** Integração científica dos acadêmicos da graduação.
+- **Investimento:** Gratuito para a comunidade acadêmica da FST.
         """)
         st.markdown("#### 📅 Programação do Evento")
         st.link_button("📅 Ver / Baixar Programação do Encontro", "COLE_LINK_PROGRAMACAO_ENCONTRO")
@@ -451,13 +451,13 @@ elif menu == "🩺 Atividades de Extensão e Vínculo com a Comunidade":
     try:
         st.image("extensao1.jpg", width=400)
     except Exception:
-        st.caption("ℹ️ *[Logo/Imagem da Mostra não encontrada]*")
+        pass
         
     st.subheader("🩺 Atividades de Extensão e Vínculo com a Comunidade")
     st.write("""
-    * **Público-alvo:** Estudantes e docentes da graduação.
-    * **Investimento:** Gratuito para Estudantes e Docentes.
-    * **Destaque:** Permite submissão de Relatos de Experiência e Resumos Expandidos com ISBN.
+- **Público-alvo:** Estudantes e docentes da graduação.
+- **Investimento:** Gratuito para Estudantes e Docentes.
+- **Destaque:** Permite submissão de Relatos de Experiência e Resumos Expandidos com ISBN.
     """)
     st.markdown("### **EIXOS TEMÁTICOS**")
     st.write("Relatos de Experiências relacionados a: **Disciplinas extensionistas; Ligas Acadêmicas; Atividades de Extensão nos Estágios; Atividades Externas às Disciplinas; Ações do PET Saúde.**")
@@ -477,12 +477,12 @@ elif menu == "🌱 PET Saúde Clima":
     try:
         st.image("pet clima.png", width=400)
     except Exception:
-        st.caption("ℹ️ *[Logo de divulgação do PET Saúde Clima não encontrada no repositório]*")
+        pass
         
     st.write("""
-    * **Público-alvo:** Integrantes do programa, estudantes e comunidade acadêmica.
-    * **Modalidade de Certificação:** Certificado de Ouvinte Participante.
-    * **Investimento:** Gratuito.
+- **Público-alvo:** Integrantes do programa, estudantes e comunidade acadêmica.
+- **Modalidade de Certificação:** Certificado de Ouvinte Participante.
+- **Investimento:** Gratuito.
     """)
     
     st.markdown("#### 🔗 Inscrição")
@@ -499,24 +499,24 @@ elif menu == "🌱 PET Saúde Clima":
     st.markdown("---")
     st.markdown("### 📝 Normas para Submissão de Relato de Experiência")
     st.markdown("""
-    * **Estrutura Obrigatória:** Introdução/Fundamentação Teórica, Descrição da Experiência (Vivência, Local, Público Envolvido), Reflexão Crítica/Resultados Alcançados, e Considerações Finais.
-    * **Extensão:** No mínimo 4 páginas e no máximo 8 páginas completas.
-    * **Formatação:** Fonte Times New Roman, tamanho 12, espaçamento entre linhas 1,0.
-    * **Palavras-chave:** De 3 a 5 palavras-chave separadas por ponto e vírgula.
+- **Estrutura Obrigatória:** Introdução/Fundamentação Teórica, Descrição da Experiência (Vivência, Local, Público Envolvido), Reflexão Crítica/Resultados Alcançados, e Considerações Finais.
+- **Extensão:** No mínimo 4 páginas e no máximo 8 páginas completas.
+- **Formatação:** Fonte Times New Roman, tamanho 12, espaçamento entre linhas 1,0.
+- **Palavras-chave:** De 3 a 5 palavras-chave separadas por ponto e vírgula.
     
     **INFORMAÇÕES PARA A SUBMISSÃO**
-    * **Formato:** O arquivo deve ser submetido através do link para o formulário específico.
-    * **Prazo:** Respeitar o cronograma oficial do evento. O ciclo de submissões encerra-se dia 10 de dezembro. Trabalhos enviados após essa data serão avaliados para o próximo ciclo.
-    * **Trabalhos:** Os trabalhos que necessitem ajustes devem submeter o novo documento com as alterações solicitadas, dentro do prazo.
-    * **Anais:** Os trabalhos aprovados são incluídos nos Anais oficiais.
-    * **Publicação:** A publicação é realizada até 45 dias após o encerramento do ciclo anual. 
+- **Formato:** O arquivo deve ser submetido através do link para o formulário específico.
+- **Prazo:** Respeitar o cronograma oficial do evento. O ciclo de submissões encerra-se dia 10 de dezembro. Trabalhos enviados após essa data serão avaliados para o próximo ciclo.
+- **Trabalhos:** Os trabalhos que necessitem ajustes devem submeter o novo documento com as alterações solicitadas, dentro do prazo.
+- **Anais:** Os trabalhos aprovados são incluídos nos Anais oficiais.
+- **Publicação:** A publicação é realizada até 45 dias após o encerramento do ciclo anual. 
     """)
     
     try:
         with open("regras_relato_experiencia.pdf", "rb") as pdf_file:
             st.download_button("📥 Baixar Regras Completas (PDF - Relato de Experiência)", pdf_file, file_name="Regras_Relato_Experiencia.pdf", mime="application/pdf")
     except Exception:
-        st.caption("ℹ️ *[PDF com regras detalhadas de Relato de Experiência em breve]*")
+        pass
 
 # --- 5. TRANSMISSÃO AO VIVO ---
 elif menu == "📺 Transmissão ao Vivo":
@@ -636,59 +636,59 @@ elif menu == "✍️ Trabalhos Científicos e Submissões":
         with tab_simples:
             st.markdown("### Normas para Submissão de Resumo Simples")
             st.markdown("""
-            * **Estrutura Obrigatória:** Introdução, Objetivos, Materiais e Métodos, Resultados e Discussão, e Considerações Finais.
-            * **Formatação:** Mínimo de 250 palavras e Máximo de 350 palavras (excluindo título e referências). Fonte Times New Roman, tamanho 12, espaçamento 1,0.
-            * **Palavras-chave:** De 3 a 5 palavras-chave separadas por ponto e vírgula.
-            * **Autores:** Permitido até 3 autores por trabalho (incluindo o orientador).
+- **Estrutura Obrigatória:** Introdução, Objetivos, Materiais e Métodos, Resultados e Discussão, e Considerações Finais.
+- **Formatação:** Mínimo de 250 palavras e Máximo de 350 palavras (excluindo título e referências). Fonte Times New Roman, tamanho 12, espaçamento 1,0.
+- **Palavras-chave:** De 3 a 5 palavras-chave separadas por ponto e vírgula.
+- **Autores:** Permitido até 3 autores por trabalho (incluindo o orientador).
             
             **INFORMAÇÕES PARA A SUBMISSÃO**
-            * **Formato:** Todos os trabalhos devem ser submetidos através da plataforma, em formulário específico.
-            * **Prazo:** As submissões devem ser realizadas estritamente dentro das datas estabelecidas no cronograma oficial.
-            * **ISBN:** Registro ISBN - necessário para a publicação dos anais do evento. Pode ser adquirido pelo organizador do evento ou solicitado nessa plataforma.
-            * **DOI (Opcional):** Autores que desejarem maior rastreabilidade podem optar pela aquisição do registro de DOI individual.
+- **Formato:** Todos os trabalhos devem ser submetidos através da plataforma, em formulário específico.
+- **Prazo:** As submissões devem ser realizadas estritamente dentro das datas estabelecidas no cronograma oficial.
+- **ISBN:** Registro ISBN - necessário para a publicação dos anais do evento. Pode ser adquirido pelo organizador do evento ou solicitado nessa plataforma.
+- **DOI (Opcional):** Autores que desejarem maior rastreabilidade podem optar pela aquisição do registro de DOI individual.
             """)
             
             try:
                 with open("regras_resumo_simples.pdf", "rb") as pdf_file:
                     st.download_button("📥 Baixar Regras Completas (PDF - Resumo Simples)", pdf_file, file_name="Regras_Resumo_Simples.pdf", mime="application/pdf")
             except Exception:
-                st.caption("ℹ️ *[PDF com regras detalhadas de Resumo Simples em breve]*")
+                pass
         
         with tab_expandido:
             st.markdown("### Normas para Submissão de Resumo Expandido")
             st.markdown("""
-            * **Estrutura Obrigatória:** Resumo, Palavras-chave, Introdução, Metodologia, Resultados e Discussão, Conclusão, Referências Bibliográficas.
-            * **Extensão:** No mínimo 4 páginas e no máximo 8 páginas completas.
-            * **Formatação:** Fonte Times New Roman, tamanho 12, espaçamento entre linhas 1,0.
+- **Estrutura Obrigatória:** Resumo, Palavras-chave, Introdução, Metodologia, Resultados e Discussão, Conclusão, Referências Bibliográficas.
+- **Extensão:** No mínimo 4 páginas e no máximo 8 páginas completas.
+- **Formatação:** Fonte Times New Roman, tamanho 12, espaçamento entre linhas 1,0.
             """)
             
             try:
                 with open("regras_resumo_expandido.pdf", "rb") as pdf_file:
                     st.download_button("📥 Baixar Regras Completas (PDF - Resumo Expandido)", pdf_file, file_name="Regras_Resumo_Expandido.pdf", mime="application/pdf")
             except Exception:
-                st.caption("ℹ️ *[PDF com regras detalhadas de Resumo Expandido em breve]*")
+                pass
 
         with tab_relato:
             st.markdown("### Normas para Submissão de Relato de Experiência")
             st.markdown("""
-            * **Estrutura Obrigatória:** Introdução/Fundamentação Teórica, Descrição da Experiência (Vivência, Local, Público Envolvido), Reflexão Crítica/Resultados Alcançados, e Considerações Finais.
-            * **Extensão:** No mínimo 4 páginas e no máximo 8 páginas completas.
-            * **Formatação:** Fonte Times New Roman, tamanho 12, espaçamento entre linhas 1,0.
-            * **Palavras-chave:** De 3 a 5 palavras-chave separadas por ponto e vírgula.
+- **Estrutura Obrigatória:** Introdução/Fundamentação Teórica, Descrição da Experiência (Vivência, Local, Público Envolvido), Reflexão Crítica/Resultados Alcançados, e Considerações Finais.
+- **Extensão:** No mínimo 4 páginas e no máximo 8 páginas completas.
+- **Formatação:** Fonte Times New Roman, tamanho 12, espaçamento entre linhas 1,0.
+- **Palavras-chave:** De 3 a 5 palavras-chave separadas por ponto e vírgula.
             
             **INFORMAÇÕES PARA A SUBMISSÃO**
-            * **Formato:** O arquivo deve ser submetido através do link para o formulário específico.
-            * **Prazo:** Respeitar o cronograma oficial do evento. O ciclo de submissões encerra-se dia 10 de dezembro. Trabalhos enviados após essa data serão avaliados para o próximo ciclo.
-            * **Trabalhos:** Os trabalhos que necessitem ajustes devem submeter o novo documento com as alterações solicitadas, dentro do prazo.
-            * **Anais:** Os trabalhos aprovados são incluídos nos Anais oficiais.
-            * **Publicação:** A publicação é realizada até 45 dias após o encerramento do ciclo anual. 
+- **Formato:** O arquivo deve ser submetido através do link para o formulário específico.
+- **Prazo:** Respeitar o cronograma oficial do evento. O ciclo de submissões encerra-se dia 10 de dezembro. Trabalhos enviados após essa data serão avaliados para o próximo ciclo.
+- **Trabalhos:** Os trabalhos que necessitem ajustes devem submeter o novo documento com as alterações solicitadas, dentro do prazo.
+- **Anais:** Os trabalhos aprovados são incluídos nos Anais oficiais.
+- **Publicação:** A publicação é realizada até 45 dias após o encerramento do ciclo anual. 
             """)
             
             try:
                 with open("regras_relato_experiencia.pdf", "rb") as pdf_file:
                     st.download_button("📥 Baixar Regras Completas (PDF - Relato de Experiência)", pdf_file, file_name="Regras_Relato_Experiencia.pdf", mime="application/pdf")
             except Exception:
-                st.caption("ℹ️ *[PDF com regras detalhadas de Relato de Experiência em breve]*")
+                pass
 
         with tab_produto:
             st.markdown("### ⚙️ Normas para Submissão de Produto Técnico-Tecnológico (Mestrado/Doutorado)")
@@ -696,10 +696,10 @@ elif menu == "✍️ Trabalhos Científicos e Submissões":
             **1. Formatação do Documento Escrito (Relatório Técnico)**
             Mesmo que o seu produto seja um software, um vídeo ou uma cartilha, você precisará submeter um documento em formato de relatório técnico conclusivo que detalha como o produto foi construído. A estrutura básica exigida baseia-se nas normas ABNT ou APA. 
             
-            * **Critérios de Avaliação:** Observar Aderência / Aplicabilidade / Inovação / Complexidade.
-            * **Configuração da Página:** Tamanho A4; margens superior e esquerda de 3 cm, inferior e direita de 2 cm.
-            * **Tipografia:** Fonte Times New Roman ou Arial, tamanho 12.
-            * **Espaçamento:** 1,5 entre linhas; recuo de parágrafo padrão.
+- **Critérios de Avaliação:** Observar Aderência / Aplicabilidade / Inovação / Complexidade.
+- **Configuração da Página:** Tamanho A4; margens superior e esquerda de 3 cm, inferior e direita de 2 cm.
+- **Tipografia:** Fonte Times New Roman ou Arial, tamanho 12.
+- **Espaçamento:** 1,5 entre linhas; recuo de parágrafo padrão.
             
             **Elementos Obrigatórios:**
             Capa, resumo e abstract (com 3 a 5 palavras-chave), introdução (justificativa do problema real), metodologia de desenvolvimento do produto, o produto em si (ou telas/links para acesso), resultados obtidos/testes e referências bibliográficas.
@@ -709,20 +709,20 @@ elif menu == "✍️ Trabalhos Científicos e Submissões":
                 with open("regras_produto_tecnologico.pdf", "rb") as pdf_file:
                     st.download_button("📥 Baixar Regras Completas (PDF - Produto Técnico-Tecnológico)", pdf_file, file_name="Regras_Produto_Tecnologico.pdf", mime="application/pdf")
             except Exception:
-                st.caption("ℹ️ *[PDF com regras detalhadas de Produto Técnico-Tecnológico em breve]*")
+                pass
                     
         with tab_completo:
             st.markdown("### Normas para Submissão de Artigo Completo")
             st.markdown("""
-            * **Estrutura Obrigatória:** Resumo, Palavras-chave, Introdução, Metodologia, Resultados e Discussão, Conclusão, Referências Bibliográficas.
-            * **Extensão:** No mínimo 8 páginas e no máximo 16 páginas completas.
+- **Estrutura Obrigatória:** Resumo, Palavras-chave, Introdução, Metodologia, Resultados e Discussão, Conclusão, Referências Bibliográficas.
+- **Extensão:** No mínimo 8 páginas e no máximo 16 páginas completas.
             """)
             
             try:
                 with open("regras_resumo_artigo.pdf", "rb") as pdf_file:
                     st.download_button("📥 Baixar Regras Completas (PDF - Artigo Completo)", pdf_file, file_name="Regras_Artigo_Completo.pdf", mime="application/pdf")
             except Exception:
-                st.caption("ℹ️ *[PDF com regras detalhadas de Artigo Completo em breve]*")
+                pass
 
         st.markdown("---")
         st.info("📌 **Importante:** Para que os arquivos sejam salvos diretamente na nuvem da comissão científica, a submissão é feita por formulário dedicado.")
