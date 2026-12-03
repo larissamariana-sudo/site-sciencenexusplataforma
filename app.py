@@ -189,7 +189,7 @@ elif menu == "🏛️ Eventos ECISS":
         st.link_button("🔗 Inscrever-se no 3º Evento (FISIO)", "https://forms.gle/LINK_INSCRICAO_FISIO_EV3")
         
     with tab_fono:
-        st.markdown("### 🗣️ O Uso Ético da Inteligência Artificial na Fonoaudiologia")
+        st.markdown("### 🗣️ **O Uso Ético da Inteligência Artificial na Fonoaudiologia** / Prof. Fgo. Esp. Danilo Mantovani")
         st.write("""
 - **Data:** 07 de dezembro de 2026  
 - **Horário:** 19:30h  
