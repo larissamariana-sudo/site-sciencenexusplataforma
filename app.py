@@ -197,7 +197,7 @@ elif menu == "🏛️ Eventos ECISS":
         """)
         
         try:
-            st.image("jornadafono.jpg", width=400)
+            st.image("logo_fono_evento1", width=400)
         except Exception:
             try:
                 st.image("logo_fono_evento1", width=400)
@@ -211,11 +211,11 @@ elif menu == "🏛️ Eventos ECISS":
             st.image("logo_fono_evento1", width=300)
         except Exception:
             try:
-                st.image("jornadafono.png", width=300)
+                st.image("logo_fono_evento1", width=300)
             except Exception:
                 st.caption("ℹ️ *[Imagem 'jornadafono' com QR Code não encontrada no repositório]*")
                 
-        st.link_button("🔗 Inscrever-se na XVI Jornada Goiana de Fonoaudiologia", "https://forms.gle/oC6S7KM46M4qrhkZA")
+        st.link_button("🔗 Inscrever-se como **OUVINTE** no Evento", "https://forms.gle/oC6S7KM46M4qrhkZA")
         
         st.markdown("---")
         st.markdown("#### 📋 Outros Eventos Simultâneos - FONO")
