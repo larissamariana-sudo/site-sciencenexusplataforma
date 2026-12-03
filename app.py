@@ -121,10 +121,10 @@ elif menu == "🏛️ Eventos ECISS":
         st.markdown("---")
         st.markdown("#### 🩺 1º Evento Principal - ENF")
         try:
-            st.image("logo_enf_evento1.png", width=350)
+            st.image("enfermagemmostra.jpeg", width=350)
         except Exception:
             st.caption("ℹ️ *[Logo do Evento 1 (ENF) não encontrada]*")
-        st.link_button("🔗 Inscrever-se no 1º Evento (ENF)", "https://forms.gle/LINK_INSCRICAO_ENF_EV1")
+        st.link_button("🔗 Inscrever-se no 1º Evento (ENF)", "https://forms.gle/AEKzjXv7V3sX3TnZ8")
         
         st.markdown("---")
         st.markdown("#### 🤲 2º Evento Prático / Minicurso - ENF")
