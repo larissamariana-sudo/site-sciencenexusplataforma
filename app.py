@@ -119,7 +119,7 @@ elif menu == "🏛️ Eventos ECISS":
     with tab_enf:
         st.markdown("### 📋 Eventos Ativos - Curso de ENF")
         st.markdown("---")
-        st.markdown("#### 🩺 1º Evento Principal - ENF")
+        st.markdown("#### 🩺 Mostra Científica dos Internatos de Enfermagem da PUC Goiás")
         try:
             st.image("enfermagemmostra.jpeg", width=350)
         except Exception:
