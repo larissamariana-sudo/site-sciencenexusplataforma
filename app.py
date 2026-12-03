@@ -189,10 +189,10 @@ elif menu == "🏛️ Eventos ECISS":
         st.link_button("🔗 Inscrever-se no 3º Evento (FISIO)", "https://forms.gle/LINK_INSCRICAO_FISIO_EV3")
         
     with tab_fono:
-        st.markdown("### 🗣️ XVI Jornada Goiana de Fonoaudiologia / X Encontro de Egressos de Fonoaudiologia (ENCERRADO)")
+        st.markdown("### 🗣️ O Uso Ético da Inteligência Artificial na Fonoaudiologia")
         st.write("""
-        * **Data:** 01 e 02 de outubro  
-        * **Horário:** 07:30 - 12:15h  
+        * **Data:** 07 de dezembro de 2026  
+        * **Horário:** 19:30h  
         * **Local:** Auditório da Área 4 da PUC Goiás  
         """)
         
@@ -215,7 +215,7 @@ elif menu == "🏛️ Eventos ECISS":
             except Exception:
                 st.caption("ℹ️ *[Imagem 'jornadafono' com QR Code não encontrada no repositório]*")
                 
-        st.link_button("🔗 Inscrever-se na XVI Jornada Goiana de Fonoaudiologia", "COLE_LINK_INSCRICAO_JORNADA_FONO")
+        st.link_button("🔗 Inscrever-se na XVI Jornada Goiana de Fonoaudiologia", "https://forms.gle/oC6S7KM46M4qrhkZA")
         
         st.markdown("---")
         st.markdown("#### 📋 Outros Eventos Simultâneos - FONO")
