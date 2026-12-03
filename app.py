@@ -190,7 +190,7 @@ elif menu == "🏛️ Eventos ECISS":
         
     with tab_fono:
         st.markdown("### 🗣️ **O Uso Ético da Inteligência Artificial na Fonoaudiologia**")
-        st.markdown("### 🗣️ Prof. Fgo. Esp. Danilo Mantovani")
+        st.markdown("### Prof. Fgo. Esp. Danilo Mantovani")
         st.write("""
 - **Data:** 07 de dezembro de 2026  
 - **Horário:** 19:30h  
