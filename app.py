@@ -124,7 +124,7 @@ elif menu == "🏛️ Eventos ECISS":
             st.image("enfermagemmostra.jpeg", width=350)
         except Exception:
             st.caption("ℹ️ *[Logo do Evento 1 (ENF) não encontrada]*")
-        st.link_button("🔗 Inscrever-se no 1º Evento (ENF)", "https://forms.gle/AEKzjXv7V3sX3TnZ8")
+        st.link_button("🔗 Inscrever-se como OUVINTE no Evento (ENF)", "https://forms.gle/AEKzjXv7V3sX3TnZ8")
         st.link_button("🔗 Inscrever trabalhos no evento (ENF)", "https://forms.gle/xbwomTtQY9SfcHDB9")
 
         st.markdown("---")
